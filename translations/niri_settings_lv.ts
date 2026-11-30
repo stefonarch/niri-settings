@@ -195,7 +195,7 @@
     <message>
         <location filename="../ui/all_tabs.py" line="412"/>
         <source>Show hotkeys at login</source>
-        <translation>Pieteikšanās laikā rādīt īsinājumtaustiņus</translation>
+        <translation>Pieteikšanās laikā rādīt saīsnes</translation>
     </message>
     <message>
         <location filename="../ui/all_tabs.py" line="414"/>
@@ -341,7 +341,7 @@
     <message>
         <location filename="../ui/all_tabs.py" line="564"/>
         <source>Screenshots:</source>
-        <translation>Ekrānuzņēmumi:</translation>
+        <translation>Ekrānattēli:</translation>
     </message>
     <message>
         <location filename="../ui/all_tabs.py" line="576"/>
@@ -369,7 +369,7 @@
     <message>
         <location filename="../ui/files_tab.py" line="24"/>
         <source>Configuration Files</source>
-        <translation>Konfigurācijas faili</translation>
+        <translation>Konfigurācijas datnes</translation>
     </message>
     <message>
         <location filename="../ui/files_tab.py" line="43"/>
@@ -406,7 +406,7 @@
         <source>Click file to edit here
 Double click to open in text editor
 Right click for other options</source>
-        <translation>Noklikšķiniet uz faila, lai to rediģētu šeit
+        <translation>Noklikšķiniet uz datnes, lai to rediģētu šeit
 Veiciet dubultklikšķi, lai atvērtu teksta redaktorā
 Noklikšķiniet ar labo pogu, lai redzētu citas iespējas</translation>
     </message>
@@ -430,7 +430,7 @@ Noklikšķiniet ar labo pogu, lai redzētu citas iespējas</translation>
     <message>
         <location filename="../ui/files_tab.py" line="210"/>
         <source>Show in file manager</source>
-        <translation>Rādīt failu pārvaldniekā</translation>
+        <translation>Rādīt datņu pārvaldniekā</translation>
     </message>
     <message>
         <location filename="../ui/files_tab.py" line="217"/>
@@ -440,7 +440,7 @@ Noklikšķiniet ar labo pogu, lai redzētu citas iespējas</translation>
     <message>
         <location filename="../ui/files_tab.py" line="224"/>
         <source>Create new file here</source>
-        <translation>Izveidot šeit jaunu failu</translation>
+        <translation>Izveidot šeit jaunu datni</translation>
     </message>
     <message>
         <location filename="../ui/files_tab.py" line="229"/>
@@ -450,12 +450,12 @@ Noklikšķiniet ar labo pogu, lai redzētu citas iespējas</translation>
     <message>
         <location filename="../ui/files_tab.py" line="234"/>
         <source>Move to trash</source>
-        <translation>Pārvietot uz miskasti</translation>
+        <translation>Pārvietot uz atkritni</translation>
     </message>
     <message>
         <location filename="../ui/files_tab.py" line="294"/>
         <source>Selected a backup file!</source>
-        <translation>Atlasīts dublējuma fails!</translation>
+        <translation>Atlasīta dublējuma datne!</translation>
     </message>
     <message>
         <location filename="../ui/files_tab.py" line="330"/>
@@ -466,17 +466,17 @@ Noklikšķiniet ar labo pogu, lai redzētu citas iespējas</translation>
     <message>
         <location filename="../ui/files_tab.py" line="301"/>
         <source>Overwrite this file with its backup?</source>
-        <translation>Vai pārrakstīt šo failu ar tā dublējumu?</translation>
+        <translation>Vai pārrakstīt šo datni ar tā dublējumu?</translation>
     </message>
     <message>
         <location filename="../ui/files_tab.py" line="331"/>
         <source>Move file to trash?</source>
-        <translation>Vai pārvietot failu uz miskasti?</translation>
+        <translation>Vai pārvietot datni uz atkritni?</translation>
     </message>
     <message>
         <location filename="../ui/files_tab.py" line="367"/>
         <source>File %1 saved</source>
-        <translation>Fails %1 saglabāts</translation>
+        <translation>Datne %1 saglabāta</translation>
     </message>
     <message>
         <location filename="../ui/files_tab.py" line="386"/>
@@ -564,7 +564,7 @@ Noklikšķiniet ar labo pogu, lai redzētu citas iespējas</translation>
     <message>
         <location filename="../ui/keybinds_tab.py" line="193"/>
         <source>Add a shortcut:</source>
-        <translation>Pievienot īsinājumtaustiņu:</translation>
+        <translation>Pievienot saīsni:</translation>
     </message>
     <message>
         <location filename="../ui/keybinds_tab.py" line="195"/>
@@ -573,8 +573,8 @@ Noklikšķiniet ar labo pogu, lai redzētu citas iespējas</translation>
 The shortcut field doesn&apos;t detect AltGr, use the checkbox instead.
 If niri shows an error validate &apos;keybinds.kdl&apos; in the next tab.</source>
         <translation>Taustiņš „Super” (Meta) pēc noklusējuma ir tas pats, kas „Mod”.
- Atlasiet rindu, kur ievietot īsinājumtaustiņu, citādi tas tiks pievienots beigās.
-Īsinājumtaustiņa lauks neatpazīst AltGr — izmantojiet izvēles rūtiņu.
+ Atlasiet rindu, kur ievietot saīsni, citādi tas tiks pievienots beigās.
+Saīsnes lauks neatpazīst AltGr — izmantojiet izvēles rūtiņu.
 Ja niri rāda kļūdu, nākamajā cilnē validējiet „keybinds.kdl”.</translation>
     </message>
     <message>
@@ -605,7 +605,7 @@ Ja niri rāda kļūdu, nākamajā cilnē validējiet „keybinds.kdl”.</transl
     <message>
         <location filename="../ui/keybinds_tab.py" line="214"/>
         <source>Allow execution when screen is locked</source>
-        <translation>Atļaut izpildi, kad ekrāns ir bloķēts</translation>
+        <translation>Atļaut izpildi, kad ekrāns ir slēgts</translation>
     </message>
     <message>
         <location filename="../ui/keybinds_tab.py" line="225"/>
@@ -616,7 +616,7 @@ Ja niri rāda kļūdu, nākamajā cilnē validējiet „keybinds.kdl”.</transl
         <location filename="../ui/keybinds_tab.py" line="227"/>
         <source>Do not show this shortcut in the hotkey overlay.
 It also allows adding a custom title after editing.</source>
-        <translation>Nerādīt šo īsinājumtaustiņu īsinājumtaustiņu pārklājumā.
+        <translation>Nerādīt šo saīsņu saīsņu pārklājumā.
 Pēc rediģēšanas tas ļauj pievienot arī pielāgotu virsrakstu.</translation>
     </message>
     <message>
@@ -627,7 +627,7 @@ Pēc rediģēšanas tas ļauj pievienot arī pielāgotu virsrakstu.</translation
     <message>
         <location filename="../ui/keybinds_tab.py" line="288"/>
         <source>Created new keybinds file</source>
-        <translation>Izveidots jauns taustiņu sasaistes fails</translation>
+        <translation>Izveidota jauna taustiņu sasaistes datne</translation>
     </message>
     <message>
         <location filename="../ui/keybinds_tab.py" line="301"/>
@@ -652,7 +652,7 @@ Pēc rediģēšanas tas ļauj pievienot arī pielāgotu virsrakstu.</translation
     <message>
         <location filename="../ui/keybinds_tab.py" line="413"/>
         <source>Error saving file: %1</source>
-        <translation>Kļūda, saglabājot failu: %1</translation>
+        <translation>Kļūda, saglabājot datni: %1</translation>
     </message>
     <message>
         <location filename="../ui/keybinds_tab.py" line="434"/>
@@ -682,14 +682,14 @@ Piemērs: firefox</translation>
         <location filename="../ui/keybinds_tab.py" line="531"/>
         <location filename="../ui/keybinds_tab.py" line="490"/>
         <source>Added new shortcut at line %1</source>
-        <translation>Jauns īsinājumtaustiņš pievienots rindā %1</translation>
+        <translation>Jauna saīsne pievienota rindā %1</translation>
     </message>
     <message>
         <location filename="../ui/keybinds_tab.py" line="617"/>
         <location filename="../ui/keybinds_tab.py" line="536"/>
         <location filename="../ui/keybinds_tab.py" line="495"/>
         <source>Error adding shortcut: %1</source>
-        <translation>Kļūda, pievienojot īsinājumtaustiņu: %1</translation>
+        <translation>Kļūda, pievienojot saīsni: %1</translation>
     </message>
     <message>
         <location filename="../ui/keybinds_tab.py" line="502"/>
@@ -780,7 +780,7 @@ copyq show
     <message>
         <location filename="../ui/keyboard_tab.py" line="162"/>
         <source>File:</source>
-        <translation>Fails:</translation>
+        <translation>Datne:</translation>
     </message>
     <message>
         <location filename="../ui/keyboard_tab.py" line="175"/>
@@ -881,12 +881,12 @@ copyq show
     <message>
         <location filename="../ui/settings_window.py" line="68"/>
         <source>Shortcuts</source>
-        <translation>Īsinājumtaustiņi</translation>
+        <translation>Saīsnes</translation>
     </message>
     <message>
         <location filename="../ui/settings_window.py" line="69"/>
         <source>Files</source>
-        <translation>Faili</translation>
+        <translation>Datnes</translation>
     </message>
     <message>
         <location filename="../ui/settings_window.py" line="70"/>
@@ -926,7 +926,7 @@ copyq show
         <location filename="../ui/settings_window.py" line="702"/>
         <location filename="../ui/settings_window.py" line="585"/>
         <source>Applying changes will reset to defaults some values, please check this file.</source>
-        <translation>Lietojot izmaiņas, dažas vērtības tiks atiestatītas uz noklusējumu — lūdzu, pārbaudiet šo failu.</translation>
+        <translation>Lietojot izmaiņas, dažas vērtības tiks atiestatītas uz noklusējumu — lūdzu, pārbaudiet šo datni.</translation>
     </message>
     <message>
         <location filename="../ui/settings_window.py" line="905"/>
@@ -1046,7 +1046,7 @@ Identiski iestatījumi pirms šīs rindas tad tiks ignorēti.</translation>
     <message>
         <location filename="../ui/tools_tab.py" line="105"/>
         <source> Hide by default backup files in &apos;Files&apos; tab</source>
-        <translation> Pēc noklusējuma cilnē „Faili” slēpt dublējuma failus</translation>
+        <translation> Pēc noklusējuma cilnē „Datnes” slēpt dublējuma datnes</translation>
     </message>
     <message>
         <location filename="../ui/tools_tab.py" line="184"/>
