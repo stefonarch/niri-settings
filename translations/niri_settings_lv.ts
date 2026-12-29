@@ -195,7 +195,7 @@
     <message>
         <location filename="../ui/all_tabs.py" line="412"/>
         <source>Show hotkeys at login</source>
-        <translation>Pieteikšanās laikā rādīt saīsnes</translation>
+        <translation>Pierakstīšanās laikā rādīt saīsnes</translation>
     </message>
     <message>
         <location filename="../ui/all_tabs.py" line="414"/>
@@ -616,7 +616,7 @@ Ja niri rāda kļūdu, nākamajā cilnē validējiet „keybinds.kdl”.</transl
         <location filename="../ui/keybinds_tab.py" line="227"/>
         <source>Do not show this shortcut in the hotkey overlay.
 It also allows adding a custom title after editing.</source>
-        <translation>Nerādīt šo saīsņu saīsņu pārklājumā.
+        <translation>Nerādīt šo saīsni saīšņu pārklājumā.
 Pēc rediģēšanas tas ļauj pievienot arī pielāgotu virsrakstu.</translation>
     </message>
     <message>
@@ -740,7 +740,7 @@ copyq show
     <message>
         <location filename="../ui/keyboard_tab.py" line="23"/>
         <source>Enable num lock at startup</source>
-        <translation>Palaišanas laikā ieslēgt Num Lock</translation>
+        <translation>Palaišanas laikā iespējot Num Lock</translation>
     </message>
     <message>
         <location filename="../ui/keyboard_tab.py" line="28"/>
